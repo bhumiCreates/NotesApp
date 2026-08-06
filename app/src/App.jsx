@@ -67,7 +67,7 @@ const App = () => {
       <h1 className="text-3xl font-bold ">Your Notes</h1>
       <div className="flex items-start justify-start leadin flex-wrap gap-5 h-full overflow-auto">
           {Task.map(function(elem,idx){
-            return <div key={idx} className="relative h-52 p-4 w-40 bg-cover rounded-2xl bg-[url('https://i.pinimg.com/736x/a7/b2/5b/a7b25b78651c0c360a92632a1c03fef8.jpg')] bg-amber-50">
+            return <div key={idx} className="relative h-52 p-4 w-40 bg-cover rounded-2xl bg-[url('/assets/bg-png.jpg')] bg-amber-50">
               <button onClick={()=>{
                 deleteNote(idx)
               }} className="absolute top-3 right-3 active:scale-90 cursor-pointer text-amber-950 "><Trash2 size={18} strokeWidth={2.25} /></button>
